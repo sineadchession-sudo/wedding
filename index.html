@@ -1,0 +1,1988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sinéad &amp; AJ — 04.06.2027</title>
+  <meta name="description" content="Join us for our wedding on 4th June 2027 at Monte do Serrinho, Algarve, Portugal.">
+  <meta property="og:title" content="Sinéad &amp; AJ — We're Getting Married! 🧡">
+  <meta property="og:description" content="4th June 2027 · Monte do Serrinho, Algarve, Portugal. Save the date!">
+  <meta property="og:image" content="">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <style>
+    /* ====================================================
+       VARIABLES & RESET
+    ==================================================== */
+    :root {
+      --coral: #F08070;
+      --coral-dark: #d96a58;
+      --cream: #FDF6F0;
+      --white: #FFFFFF;
+      --dark: #2D2D2D;
+      --mid: #555555;
+      --light: #888888;
+      --font-script: 'Dancing Script', cursive;
+      --font-body: 'DM Sans', sans-serif;
+      --max-width: 1100px;
+      --nav-height: 64px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--dark);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ====================================================
+       DOODLE FLOAT ANIMATIONS
+    ==================================================== */
+    @keyframes float-a {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-14px) rotate(4deg); }
+    }
+    @keyframes float-b {
+      0%, 100% { transform: translateY(0) rotate(-3deg); }
+      50% { transform: translateY(-10px) rotate(3deg); }
+    }
+    @keyframes float-c {
+      0%, 100% { transform: translateY(0) rotate(2deg); }
+      33% { transform: translateY(-12px) rotate(-3deg); }
+      66% { transform: translateY(6px) rotate(5deg); }
+    }
+    @keyframes float-d {
+      0%, 100% { transform: translateY(0) rotate(-1deg); }
+      50% { transform: translateY(-18px) rotate(2deg); }
+    }
+    @keyframes float-e {
+      0%, 100% { transform: translateY(0) rotate(5deg); }
+      50% { transform: translateY(-8px) rotate(-5deg); }
+    }
+
+    .float-a { animation: float-a 5s ease-in-out infinite; }
+    .float-b { animation: float-b 6.5s ease-in-out infinite; }
+    .float-c { animation: float-c 7s ease-in-out infinite; }
+    .float-d { animation: float-d 4.5s ease-in-out infinite; }
+    .float-e { animation: float-e 5.5s ease-in-out infinite; }
+
+    /* ====================================================
+       SCROLL ANIMATIONS
+    ==================================================== */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(36px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+    .delay-4 { transition-delay: 0.45s; }
+    .delay-5 { transition-delay: 0.6s; }
+
+    /* ====================================================
+       NAVIGATION
+    ==================================================== */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: var(--coral);
+      height: var(--nav-height);
+      box-shadow: 0 2px 24px rgba(240, 128, 112, 0.3);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 100%;
+      padding: 0 2rem;
+      max-width: 1320px;
+      margin: 0 auto;
+    }
+
+    .nav-wordmark {
+      font-family: var(--font-script);
+      color: var(--white);
+      font-size: 1.5rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.75rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--white);
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-weight: 500;
+      opacity: 0.88;
+      transition: opacity 0.2s;
+    }
+    .nav-links a:hover { opacity: 1; }
+
+    .nav-hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 6px;
+      background: none;
+      border: none;
+      outline: none;
+    }
+    .nav-hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: white;
+      border-radius: 2px;
+      transition: all 0.3s ease;
+    }
+    .nav-hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .nav-hamburger.open span:nth-child(2) { opacity: 0; transform: translateX(-8px); }
+    .nav-hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+    /* Mobile full-screen overlay nav */
+    .nav-overlay {
+      display: none;
+      position: fixed;
+      top: var(--nav-height);
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: var(--coral);
+      z-index: 999;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 2.25rem;
+    }
+    .nav-overlay.open { display: flex; }
+    .nav-overlay a {
+      color: white;
+      font-size: 1rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-weight: 500;
+      opacity: 0.9;
+    }
+    .nav-overlay a:hover { opacity: 1; }
+
+    /* ====================================================
+       SECTION BASE STYLES
+    ==================================================== */
+    section {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .section-coral { background: var(--coral); }
+    .section-cream { background: var(--cream); }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 100px 32px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Background doodle elements (scattered) */
+    .doodle-scatter {
+      position: absolute;
+      pointer-events: none;
+      user-select: none;
+      z-index: 1;
+    }
+    .section-coral .doodle-scatter { color: rgba(255,255,255,0.55); }
+    .section-cream .doodle-scatter { color: rgba(240,128,112,0.45); }
+
+    /* ====================================================
+       HERO SECTION
+    ==================================================== */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-top: var(--nav-height);
+    }
+
+    .hero-content {
+      text-align: center;
+      padding: 3rem 1.5rem 4rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-names {
+      font-family: var(--font-script);
+      font-size: clamp(5rem, 14vw, 10rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 0.95;
+    }
+
+    .hero-plus {
+      font-family: var(--font-script);
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      color: rgba(255,255,255,0.75);
+      display: block;
+      margin: 0.4rem 0;
+    }
+
+    .hero-tagline {
+      font-size: clamp(0.65rem, 1.8vw, 0.8rem);
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.9);
+      margin: 1.75rem 0 0.7rem;
+      font-weight: 500;
+    }
+
+    .hero-date {
+      font-size: clamp(0.85rem, 2.5vw, 1.1rem);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.95);
+      margin-bottom: 0.4rem;
+      font-weight: 500;
+    }
+
+    .hero-venue {
+      font-size: clamp(0.7rem, 1.8vw, 0.85rem);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.75);
+      line-height: 1.8;
+    }
+
+    .hero-rule {
+      width: 50px;
+      height: 2px;
+      background: rgba(255,255,255,0.45);
+      margin: 2rem auto;
+      border-radius: 2px;
+    }
+
+    /* ---- Countdown ---- */
+    .countdown-wrap {
+      margin-top: 2.25rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .countdown-box {
+      position: relative;
+      background: rgba(255,255,255,0.13);
+      border: 2px solid rgba(255,255,255,0.32);
+      border-radius: 22px;
+      padding: 1.75rem 2.75rem 1.5rem;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .countdown-rings {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 14px;
+      background: var(--coral);
+      padding: 0 10px;
+    }
+    .countdown-ring {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2px solid rgba(255,255,255,0.6);
+    }
+
+    .countdown-box-label {
+      font-family: var(--font-script);
+      font-size: 1rem;
+      color: rgba(255,255,255,0.8);
+      text-align: center;
+      margin-bottom: 1.1rem;
+    }
+
+    .countdown-digits {
+      display: flex;
+      gap: 0.4rem;
+      align-items: flex-start;
+    }
+
+    .countdown-unit {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 64px;
+    }
+
+    .countdown-num {
+      font-family: var(--font-body);
+      font-size: clamp(2.2rem, 6vw, 3.25rem);
+      font-weight: 600;
+      color: var(--white);
+      line-height: 1;
+      transition: transform 0.15s ease;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .countdown-num.tick { transform: scale(1.12); }
+
+    .countdown-unit-label {
+      font-size: 0.58rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.65);
+      margin-top: 0.45rem;
+    }
+
+    .countdown-colon {
+      font-size: 2.2rem;
+      color: rgba(255,255,255,0.45);
+      line-height: 1.1;
+      font-weight: 300;
+      padding: 0 0.1rem;
+    }
+
+    /* ====================================================
+       HELLO YOU SECTION
+    ==================================================== */
+    #hello .container {
+      display: flex;
+      align-items: center;
+      gap: 4rem;
+      flex-wrap: wrap;
+    }
+
+    .hello-text-col {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .section-script-heading {
+      font-family: var(--font-script);
+      font-weight: 700;
+      line-height: 1.05;
+    }
+
+    .hello-heading {
+      font-size: clamp(3rem, 8vw, 5.5rem);
+      color: var(--coral);
+      margin-bottom: 1.5rem;
+    }
+
+    .hello-body {
+      font-size: 1.05rem;
+      line-height: 1.85;
+      color: var(--mid);
+    }
+    .hello-body p + p { margin-top: 1rem; }
+
+    .hello-sign {
+      font-family: var(--font-script);
+      font-size: 1.7rem;
+      color: var(--coral);
+      margin-top: 1.5rem;
+      font-weight: 600;
+    }
+
+    .hello-cal-col {
+      flex: 0 0 200px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* ====================================================
+       THE WEEKEND SECTION
+    ==================================================== */
+    #weekend .container { text-align: center; }
+
+    .section-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+    }
+    .on-coral { color: rgba(255,255,255,0.75); }
+    .on-cream { color: var(--light); }
+
+    .weekend-heading {
+      font-size: clamp(2.5rem, 7vw, 4.5rem);
+      color: var(--white);
+      margin-bottom: 2.5rem;
+    }
+
+    .weekend-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.08fr 1fr;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .day-card {
+      background: var(--cream);
+      border-radius: 24px;
+      padding: 2.5rem 1.75rem;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .day-card:hover { transform: translateY(-5px); box-shadow: 0 20px 50px rgba(0,0,0,0.1); }
+
+    .day-card-featured {
+      background: var(--white);
+      transform: translateY(-10px);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.12);
+      border: 3px solid rgba(255,255,255,0.7);
+    }
+    .day-card-featured:hover { transform: translateY(-14px); }
+
+    .card-icon {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 1.25rem;
+      color: var(--coral);
+    }
+    .day-card-featured .card-icon { color: var(--coral); }
+
+    .card-date {
+      font-size: 0.63rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--coral);
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+
+    .card-heading {
+      font-family: var(--font-script);
+      font-size: 1.9rem;
+      color: var(--dark);
+      margin-bottom: 0.9rem;
+      line-height: 1.1;
+    }
+
+    .card-body {
+      font-size: 0.9rem;
+      line-height: 1.75;
+      color: var(--mid);
+    }
+
+    .card-detail {
+      font-size: 0.88rem;
+      line-height: 1.9;
+      color: var(--light);
+      margin-top: 0.9rem;
+    }
+
+    .card-note {
+      font-size: 0.83rem;
+      color: var(--coral);
+      margin-top: 1rem;
+      font-weight: 500;
+    }
+
+    /* ====================================================
+       THE WEDDING DAY
+    ==================================================== */
+    #the-day .container { max-width: 780px; }
+
+    .day-heading {
+      font-size: clamp(2.5rem, 7vw, 4.5rem);
+      color: var(--coral);
+      text-align: center;
+      margin-bottom: 0.5rem;
+    }
+
+    .day-subhead {
+      text-align: center;
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--light);
+      margin-bottom: 3.5rem;
+    }
+
+    .timeline-phase { margin-bottom: 2.25rem; }
+
+    .phase-divider {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .phase-rule {
+      flex: 1;
+      height: 1px;
+      background: rgba(240,128,112,0.35);
+    }
+    .phase-name {
+      font-size: 0.62rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--coral);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .phase-icon {
+      width: 20px;
+      height: 20px;
+      color: var(--coral);
+      flex-shrink: 0;
+    }
+
+    .timeline-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .timeline-table tr { border-bottom: 1px solid rgba(240,128,112,0.12); }
+    .timeline-table tr:last-child { border-bottom: none; }
+    .timeline-table td { padding: 0.8rem 0.75rem; font-size: 0.95rem; vertical-align: middle; }
+
+    .td-time {
+      white-space: nowrap;
+      color: var(--coral);
+      font-weight: 500;
+      min-width: 85px;
+      font-size: 0.9rem;
+    }
+    .td-event {
+      color: var(--dark);
+      font-weight: 400;
+    }
+    .td-location {
+      text-align: right;
+      color: var(--light);
+      font-size: 0.82rem;
+      font-style: italic;
+      white-space: nowrap;
+    }
+
+    /* ====================================================
+       FOOD & DRINK
+    ==================================================== */
+    #food .container {
+      max-width: 760px;
+      text-align: center;
+    }
+
+    .food-icon-wrap {
+      width: 90px;
+      height: 100px;
+      margin: 0 auto 1.75rem;
+      color: rgba(255,255,255,0.85);
+    }
+
+    .food-heading {
+      font-size: clamp(3rem, 8vw, 5.5rem);
+      color: var(--white);
+      margin-bottom: 1.5rem;
+    }
+
+    .food-body {
+      font-size: 1.05rem;
+      line-height: 1.9;
+      color: rgba(255,255,255,0.9);
+    }
+    .food-body p + p { margin-top: 1rem; }
+
+    .food-note {
+      margin-top: 2rem;
+      padding: 1.25rem 1.5rem;
+      background: rgba(255,255,255,0.14);
+      border-radius: 14px;
+      font-size: 0.9rem;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.82);
+    }
+
+    /* ====================================================
+       TRAVEL & WHERE TO STAY
+    ==================================================== */
+    #travel .container { text-align: center; }
+
+    .travel-heading {
+      font-size: clamp(2.5rem, 7vw, 4.5rem);
+      color: var(--coral);
+      margin-bottom: 0.5rem;
+    }
+
+    .travel-subhead {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--light);
+      margin-bottom: 3rem;
+    }
+
+    .travel-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .travel-card {
+      background: var(--white);
+      border-radius: 200px 200px 24px 24px;
+      padding: 3rem 1.75rem 2.5rem;
+      border: 2px solid rgba(240,128,112,0.18);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+    }
+    .travel-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 50px rgba(240,128,112,0.15);
+    }
+
+    .travel-icon {
+      width: 58px;
+      height: 58px;
+      margin: 0 auto 1.25rem;
+      color: var(--coral);
+    }
+
+    .travel-card-title {
+      font-size: 0.63rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--coral);
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+
+    .travel-card-body {
+      font-size: 0.9rem;
+      line-height: 1.78;
+      color: var(--mid);
+    }
+
+    .booking-row {
+      margin-top: 0.5rem;
+    }
+
+    .btn-booking {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--coral);
+      color: white;
+      padding: 0.95rem 2rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    }
+    .btn-booking:hover {
+      background: var(--coral-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(240,128,112,0.35);
+    }
+
+    /* ====================================================
+       RSVP
+    ==================================================== */
+    #rsvp .container {
+      text-align: center;
+      max-width: 680px;
+    }
+
+    .rsvp-icon-wrap {
+      width: 90px;
+      height: 70px;
+      margin: 0 auto 1.5rem;
+      color: rgba(255,255,255,0.85);
+    }
+
+    .rsvp-heading {
+      font-size: clamp(3.5rem, 9vw, 6rem);
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    .rsvp-body {
+      font-size: 1.1rem;
+      color: rgba(255,255,255,0.9);
+      line-height: 1.7;
+      margin-bottom: 0.6rem;
+    }
+
+    .rsvp-deadline {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 2.5rem;
+      letter-spacing: 0.06em;
+    }
+
+    .btn-rsvp {
+      display: inline-block;
+      background: var(--cream);
+      color: var(--coral);
+      padding: 1.15rem 3.75rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border: 2.5px solid rgba(255,255,255,0.5);
+      transition: all 0.25s ease;
+    }
+    .btn-rsvp:hover {
+      background: white;
+      transform: translateY(-3px);
+      box-shadow: 0 14px 36px rgba(0,0,0,0.12);
+    }
+
+    /* ====================================================
+       FAQ
+    ==================================================== */
+    #faq .container { max-width: 780px; }
+
+    .faq-heading {
+      font-size: clamp(2.5rem, 7vw, 4.5rem);
+      color: var(--coral);
+      text-align: center;
+      margin-bottom: 0.5rem;
+    }
+
+    .faq-subhead {
+      text-align: center;
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--light);
+      margin-bottom: 3rem;
+    }
+
+    .faq-list { list-style: none; }
+
+    details.faq-item {
+      border-bottom: 1px solid rgba(240,128,112,0.2);
+    }
+    details.faq-item:first-of-type {
+      border-top: 1px solid rgba(240,128,112,0.2);
+    }
+
+    details.faq-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.25rem 0;
+      cursor: pointer;
+      font-size: 0.98rem;
+      font-weight: 500;
+      color: var(--dark);
+      list-style: none;
+      user-select: none;
+    }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+
+    .faq-q-left {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .faq-spark {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      color: var(--coral);
+    }
+
+    .faq-chevron {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      color: var(--coral);
+      transition: transform 0.3s ease;
+    }
+    details[open] .faq-chevron { transform: rotate(180deg); }
+
+    .faq-answer {
+      padding: 0.25rem 0 1.5rem 2.7rem;
+      font-size: 0.95rem;
+      line-height: 1.85;
+      color: var(--mid);
+    }
+    .faq-answer p + p { margin-top: 0.75rem; }
+    .faq-answer a { color: var(--coral); text-decoration: underline; }
+    .faq-answer a:hover { color: var(--coral-dark); }
+
+    /* ====================================================
+       FOOTER
+    ==================================================== */
+    footer {
+      background: var(--dark);
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+    }
+
+    .footer-names {
+      font-family: var(--font-script);
+      font-size: 1.6rem;
+      color: rgba(255,255,255,0.65);
+      margin-bottom: 0.6rem;
+    }
+
+    .footer-date {
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.3);
+    }
+
+    /* ====================================================
+       RESPONSIVE — TABLET (768–1024)
+    ==================================================== */
+    @media (min-width: 768px) and (max-width: 1024px) {
+      .weekend-grid { grid-template-columns: 1fr 1.06fr 1fr; gap: 1rem; }
+      .travel-grid { gap: 1rem; }
+    }
+
+    /* ====================================================
+       RESPONSIVE — MOBILE (< 768px)
+    ==================================================== */
+    @media (max-width: 767px) {
+      .container { padding: 72px 20px; }
+
+      .nav-links { display: none; }
+      .nav-hamburger { display: flex; }
+
+      .weekend-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: 0 auto;
+        gap: 1.25rem;
+      }
+      .day-card-featured { transform: translateY(0); box-shadow: 0 12px 32px rgba(0,0,0,0.1); }
+      .day-card-featured:hover { transform: translateY(-5px); }
+
+      .travel-grid {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+        margin: 0 auto 2rem;
+      }
+      .travel-card { border-radius: 120px 120px 20px 20px; }
+
+      #hello .container { flex-direction: column-reverse; gap: 2rem; }
+      .hello-cal-col { flex: 0 0 160px; }
+
+      .countdown-digits { gap: 0.3rem; }
+      .countdown-unit { min-width: 52px; }
+      .countdown-box { padding: 1.5rem 1.5rem; }
+      .countdown-num { font-size: 2rem; }
+
+      .td-location { display: none; }
+
+      .btn-booking { width: 100%; justify-content: center; }
+
+      .timeline-table td { padding: 0.65rem 0.4rem; font-size: 0.88rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================================================
+       NAVIGATION
+  ================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-wordmark">sinéad &amp; aj</a>
+      <ul class="nav-links" role="list">
+        <li><a href="#weekend">The Weekend</a></li>
+        <li><a href="#the-day">The Day</a></li>
+        <li><a href="#food">Food &amp; Drink</a></li>
+        <li><a href="#travel">Travel</a></li>
+        <li><a href="#rsvp">RSVP</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <button class="nav-hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile nav overlay -->
+  <div class="nav-overlay" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <a href="#weekend" class="nav-overlay-link">The Weekend</a>
+    <a href="#the-day" class="nav-overlay-link">The Day</a>
+    <a href="#food" class="nav-overlay-link">Food &amp; Drink</a>
+    <a href="#travel" class="nav-overlay-link">Travel</a>
+    <a href="#rsvp" class="nav-overlay-link">RSVP</a>
+    <a href="#faq" class="nav-overlay-link">FAQ</a>
+  </div>
+
+  <!-- ================================================
+       HERO SECTION
+  ================================================ -->
+  <section id="hero" class="section section-coral">
+
+    <!-- Scattered doodles -->
+    <!-- Disco ball — top left -->
+    <div class="doodle-scatter float-b" style="top:7%;left:3%;width:130px;height:150px;">
+      <svg viewBox="0 0 100 120" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <defs><clipPath id="ball-clip"><circle cx="50" cy="62" r="34"/></clipPath></defs>
+        <line x1="50" y1="4" x2="50" y2="16" stroke-width="2"/>
+        <circle cx="50" cy="62" r="34" stroke-width="2.5"/>
+        <g clip-path="url(#ball-clip)">
+          <path d="M18,50 Q50,45 82,50" stroke-width="1.5"/>
+          <path d="M16,62 Q50,57 84,62" stroke-width="1.5"/>
+          <path d="M18,74 Q50,79 82,74" stroke-width="1.5"/>
+          <path d="M38,28 Q35,62 38,96" stroke-width="1.5"/>
+          <path d="M50,28 Q47,62 50,96" stroke-width="1.5"/>
+          <path d="M62,28 Q65,62 62,96" stroke-width="1.5"/>
+        </g>
+        <path d="M86,22 L87,17 L88,22 L93,23 L88,24 L87,29 L86,24 L81,23 Z" stroke-width="1.5"/>
+        <path d="M8,40 L9,36 L10,40 L14,41 L10,42 L9,46 L8,42 L4,41 Z" stroke-width="1.5"/>
+        <path d="M90,82 L91,78 L92,82 L96,83 L92,84 L91,88 L90,84 L86,83 Z" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <!-- Bouquet — top right -->
+    <div class="doodle-scatter float-a" style="top:5%;right:3%;width:115px;height:130px;">
+      <svg viewBox="0 0 90 110" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <!-- Roses -->
+        <circle cx="45" cy="22" r="12" stroke-width="2"/>
+        <path d="M39,20 Q45,14 51,20 Q45,26 39,20 Z" stroke-width="1.5"/>
+        <path d="M38,24 Q45,28 52,24" stroke-width="1.5"/>
+        <circle cx="25" cy="35" r="10" stroke-width="2"/>
+        <path d="M20,33 Q25,27 30,33 Q25,39 20,33 Z" stroke-width="1.5"/>
+        <circle cx="65" cy="35" r="10" stroke-width="2"/>
+        <path d="M60,33 Q65,27 70,33 Q65,39 60,33 Z" stroke-width="1.5"/>
+        <!-- Leaves -->
+        <path d="M35,45 Q28,50 22,58 Q28,54 36,52" stroke-width="1.8"/>
+        <path d="M55,45 Q62,50 68,58 Q62,54 54,52" stroke-width="1.8"/>
+        <!-- Stems -->
+        <path d="M45,34 Q44,55 44,75" stroke-width="2"/>
+        <path d="M25,45 Q32,58 44,70" stroke-width="2"/>
+        <path d="M65,45 Q58,58 46,70" stroke-width="2"/>
+        <!-- Ribbon wrap -->
+        <path d="M32,72 Q45,68 58,72 Q55,78 45,80 Q35,78 32,72 Z" stroke-width="2"/>
+        <path d="M35,76 Q45,74 55,76" stroke-width="1.5"/>
+        <!-- Ribbon tails -->
+        <path d="M39,80 Q36,90 30,96" stroke-width="1.5"/>
+        <path d="M51,80 Q54,90 60,96" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <!-- Heart — mid left -->
+    <div class="doodle-scatter float-c" style="top:50%;left:6%;width:70px;height:65px;">
+      <svg viewBox="0 0 60 56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M30 48 Q16 36 10 28 Q4 18 10 11 Q16 4 24 8 Q28 10 30 14 Q32 10 36 8 Q44 4 50 11 Q56 18 50 28 Q44 36 30 48 Z" stroke-width="2.5"/>
+      </svg>
+    </div>
+
+    <!-- Heart — mid right -->
+    <div class="doodle-scatter float-d" style="top:45%;right:7%;width:50px;height:46px;">
+      <svg viewBox="0 0 60 56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M30 48 Q16 36 10 28 Q4 18 10 11 Q16 4 24 8 Q28 10 30 14 Q32 10 36 8 Q44 4 50 11 Q56 18 50 28 Q44 36 30 48 Z" stroke-width="2.5"/>
+      </svg>
+    </div>
+
+    <!-- Small sparkle — upper centre left -->
+    <div class="doodle-scatter float-e" style="top:20%;left:22%;width:40px;height:40px;">
+      <svg viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="1.8"/>
+        <path d="M10 10 L16.5 21 M40 10 L33.5 21 M10 40 L16.5 29 M40 40 L33.5 29" stroke-width="1.2"/>
+      </svg>
+    </div>
+
+    <!-- Sparkle — lower right -->
+    <div class="doodle-scatter float-b" style="bottom:22%;right:16%;width:36px;height:36px;">
+      <svg viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="1.8"/>
+      </svg>
+    </div>
+
+    <!-- Small heart — bottom left -->
+    <div class="doodle-scatter float-a" style="bottom:18%;left:14%;width:44px;height:40px;">
+      <svg viewBox="0 0 60 56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M30 48 Q16 36 10 28 Q4 18 10 11 Q16 4 24 8 Q28 10 30 14 Q32 10 36 8 Q44 4 50 11 Q56 18 50 28 Q44 36 30 48 Z" stroke-width="2.5"/>
+      </svg>
+    </div>
+
+    <!-- Bow — bottom centre right -->
+    <div class="doodle-scatter float-c" style="bottom:10%;right:8%;width:80px;height:60px;">
+      <svg viewBox="0 0 90 70" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <!-- Left loop -->
+        <path d="M44 35 Q34 20 18 18 Q8 18 8 28 Q8 38 20 40 Q34 42 44 35 Z" stroke-width="2"/>
+        <!-- Right loop -->
+        <path d="M46 35 Q56 20 72 18 Q82 18 82 28 Q82 38 70 40 Q56 42 46 35 Z" stroke-width="2"/>
+        <!-- Knot -->
+        <ellipse cx="45" cy="35" rx="5" ry="6" stroke-width="2"/>
+        <!-- Trailing ribbons -->
+        <path d="M42 40 Q36 55 28 62" stroke-width="1.8"/>
+        <path d="M48 40 Q54 55 62 62" stroke-width="1.8"/>
+      </svg>
+    </div>
+
+    <!-- Content -->
+    <div class="hero-content fade-up">
+      <div class="hero-names">
+        Sinéad
+        <span class="hero-plus">+</span>
+        AJ
+      </div>
+
+      <p class="hero-tagline">We're getting married!</p>
+      <p class="hero-date">On Friday 4th June 2027 · Ceremony 4:00&thinsp;PM</p>
+      <p class="hero-venue">
+        Monte do Serrinho Country House<br>
+        Algarve, Portugal
+      </p>
+
+      <div class="hero-rule"></div>
+
+      <div class="countdown-wrap">
+        <div class="countdown-box">
+          <div class="countdown-rings">
+            <div class="countdown-ring"></div>
+            <div class="countdown-ring"></div>
+            <div class="countdown-ring"></div>
+          </div>
+          <p class="countdown-box-label">counting down to the big day</p>
+          <div class="countdown-digits">
+            <div class="countdown-unit">
+              <span class="countdown-num" id="cd-days">---</span>
+              <span class="countdown-unit-label">Days</span>
+            </div>
+            <span class="countdown-colon">:</span>
+            <div class="countdown-unit">
+              <span class="countdown-num" id="cd-hours">--</span>
+              <span class="countdown-unit-label">Hours</span>
+            </div>
+            <span class="countdown-colon">:</span>
+            <div class="countdown-unit">
+              <span class="countdown-num" id="cd-mins">--</span>
+              <span class="countdown-unit-label">Mins</span>
+            </div>
+            <span class="countdown-colon">:</span>
+            <div class="countdown-unit">
+              <span class="countdown-num" id="cd-secs">--</span>
+              <span class="countdown-unit-label">Secs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       HELLO YOU
+  ================================================ -->
+  <section id="hello" class="section section-cream">
+
+    <!-- Scattered sparkles -->
+    <div class="doodle-scatter float-c" style="top:8%;right:4%;width:50px;height:50px;">
+      <svg viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="2"/>
+      </svg>
+    </div>
+    <div class="doodle-scatter float-e" style="bottom:10%;left:3%;width:38px;height:38px;">
+      <svg viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="2"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="hello-cal-col fade-up">
+        <!-- Calendar illustration -->
+        <svg width="190" height="210" viewBox="0 0 190 210" fill="none" stroke="#F08070" stroke-linecap="round" stroke-linejoin="round" aria-label="Calendar showing Sinéad + AJ 04.06.2027" role="img">
+          <!-- Rings at top -->
+          <line x1="55" y1="8" x2="55" y2="30" stroke-width="3"/>
+          <line x1="95" y1="8" x2="95" y2="30" stroke-width="3"/>
+          <line x1="135" y1="8" x2="135" y2="30" stroke-width="3"/>
+          <circle cx="55" cy="22" r="9" stroke-width="2.5"/>
+          <circle cx="95" cy="22" r="9" stroke-width="2.5"/>
+          <circle cx="135" cy="22" r="9" stroke-width="2.5"/>
+          <!-- Card outline -->
+          <rect x="8" y="20" width="174" height="182" rx="12" stroke-width="2.5"/>
+          <!-- Top bar -->
+          <rect x="8" y="20" width="174" height="38" rx="12" stroke-width="2.5" fill="#F08070" stroke="#F08070"/>
+          <!-- Date number - big -->
+          <text x="95" y="105" font-family="Dancing Script, cursive" font-size="54" font-weight="700" text-anchor="middle" stroke="none" fill="#F08070">04</text>
+          <!-- Divider -->
+          <line x1="30" y1="118" x2="160" y2="118" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <!-- Month year -->
+          <text x="95" y="145" font-family="DM Sans, sans-serif" font-size="13" text-anchor="middle" letter-spacing="3" stroke="none" fill="#888">JUNE 2027</text>
+          <!-- Names script -->
+          <text x="95" y="178" font-family="Dancing Script, cursive" font-size="22" font-weight="600" text-anchor="middle" stroke="none" fill="#F08070">Sinéad + AJ</text>
+        </svg>
+      </div>
+
+      <div class="hello-text-col">
+        <h2 class="section-script-heading hello-heading fade-up">hello you!</h2>
+        <div class="hello-body fade-up delay-1">
+          <p>Welcome to our wedding website — everything you need to know about the big day (and the big weekend).</p>
+          <p>We are SO excited to celebrate with the people who mean the most to us. Thank you for being such an important part of our lives — it simply wouldn't be the same without you.</p>
+          <p>Any questions? You know where we are.</p>
+        </div>
+        <p class="hello-sign fade-up delay-2">All our love, Sinéad &amp; AJ 🧡</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       THE WEEKEND
+  ================================================ -->
+  <section id="weekend" class="section section-coral">
+
+    <!-- Background stars -->
+    <div class="doodle-scatter float-d" style="top:10%;left:6%;width:45px;height:45px;">
+      <svg viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="1.8"/>
+      </svg>
+    </div>
+    <div class="doodle-scatter float-b" style="bottom:12%;right:5%;width:55px;height:55px;">
+      <svg viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="1.8"/>
+        <path d="M10 10 L16 21 M40 10 L34 21 M10 40 L16 29 M40 40 L34 29" stroke-width="1.2"/>
+      </svg>
+    </div>
+    <div class="doodle-scatter float-e" style="top:55%;left:1%;width:38px;height:38px;">
+      <svg viewBox="0 0 60 56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M30 48 Q16 36 10 28 Q4 18 10 11 Q16 4 24 8 Q28 10 30 14 Q32 10 36 8 Q44 4 50 11 Q56 18 50 28 Q44 36 30 48 Z" stroke-width="2.5"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <p class="section-label on-coral fade-up">join us for the whole weekend</p>
+      <h2 class="section-script-heading weekend-heading fade-up delay-1">the weekend</h2>
+
+      <div class="weekend-grid">
+        <!-- Thursday -->
+        <div class="day-card fade-up delay-2">
+          <div class="card-icon">
+            <!-- Champagne coupe -->
+            <svg viewBox="0 0 70 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <!-- Bowl -->
+              <path d="M15 12 Q35 36 55 12" stroke-width="2.5"/>
+              <line x1="15" y1="12" x2="55" y2="12" stroke-width="2"/>
+              <!-- Stem -->
+              <line x1="35" y1="36" x2="35" y2="72" stroke-width="2.5"/>
+              <!-- Base -->
+              <path d="M18 72 Q35 68 52 72" stroke-width="2.5"/>
+              <!-- Bow on stem -->
+              <path d="M35 56 Q27 50 22 52 Q24 56 35 56 Z" stroke-width="1.8"/>
+              <path d="M35 56 Q43 50 48 52 Q46 56 35 56 Z" stroke-width="1.8"/>
+              <circle cx="35" cy="56" r="2.5" stroke-width="1.8"/>
+              <!-- Bubbles -->
+              <circle cx="28" cy="22" r="2" stroke-width="1.5"/>
+              <circle cx="35" cy="18" r="1.5" stroke-width="1.5"/>
+              <circle cx="42" cy="23" r="2" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <p class="card-date">Thursday 3rd June</p>
+          <h3 class="card-heading">Pre-Party</h3>
+          <p class="card-body">Join us and our families for drinks to kick off the weekend!</p>
+          <div class="card-detail">
+            📍 Quasi's Bar, Cabanas de Tavira<br>
+            🕕 6:00 PM – 10:00 PM
+          </div>
+          <p class="card-note">First drink on us 🥂</p>
+        </div>
+
+        <!-- Friday (featured) -->
+        <div class="day-card day-card-featured fade-up delay-3">
+          <div class="card-icon">
+            <!-- Sparkle heart -->
+            <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M40 64 Q22 48 13 38 Q4 24 14 14 Q22 5 32 10 Q37 13 40 18 Q43 13 48 10 Q58 5 66 14 Q76 24 67 38 Q58 48 40 64 Z" stroke-width="2.5"/>
+              <path d="M40 14 L41 22 L40 23.5 L39 22 Z M40 64 L39 56 L40 54.5 L41 56 Z" stroke-width="1.8"/>
+              <path d="M16 39 L24 38 L25.5 39 L24 40 Z M64 39 L56 40 L54.5 39 L56 38 Z" stroke-width="1.8"/>
+            </svg>
+          </div>
+          <p class="card-date">Friday 4th June</p>
+          <h3 class="card-heading">The Wedding Day ✨</h3>
+          <p class="card-body">Ceremony. Cocktails. Dinner. Dancing. A night we'll never forget.</p>
+          <div class="card-detail">
+            📍 Monte do Serrinho Country House, Algarve<br>
+            🕓 Ceremony 4:00 PM
+          </div>
+        </div>
+
+        <!-- Saturday -->
+        <div class="day-card fade-up delay-4">
+          <div class="card-icon">
+            <!-- Small disco ball -->
+            <svg viewBox="0 0 70 80" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <defs><clipPath id="mini-ball"><circle cx="35" cy="44" r="24"/></clipPath></defs>
+              <line x1="35" y1="6" x2="35" y2="18" stroke-width="2"/>
+              <circle cx="35" cy="44" r="24" stroke-width="2.5"/>
+              <g clip-path="url(#mini-ball)">
+                <path d="M12,36 Q35,32 58,36" stroke-width="1.5"/>
+                <path d="M11,44 Q35,40 59,44" stroke-width="1.5"/>
+                <path d="M12,52 Q35,56 58,52" stroke-width="1.5"/>
+                <path d="M26,20 Q23,44 26,68" stroke-width="1.5"/>
+                <path d="M35,20 Q32,44 35,68" stroke-width="1.5"/>
+                <path d="M44,20 Q47,44 44,68" stroke-width="1.5"/>
+              </g>
+              <path d="M58,18 L59,14 L60,18 L64,19 L60,20 L59,24 L58,20 L54,19 Z" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <p class="card-date">Saturday 5th June</p>
+          <h3 class="card-heading">After-Party</h3>
+          <p class="card-body">We're not ready to stop celebrating — and we hope you aren't either.</p>
+          <div class="card-detail">
+            📍 Jolly Sailor, Cabanas de Tavira<br>
+            🕕 6:00 PM – 10:00 PM
+          </div>
+          <p class="card-note">First drink on us 🥂</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       THE WEDDING DAY
+  ================================================ -->
+  <section id="the-day" class="section section-cream">
+
+    <!-- Doodle — ring, corner -->
+    <div class="doodle-scatter float-b" style="top:6%;right:3%;width:90px;height:90px;">
+      <svg viewBox="0 0 90 90" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <!-- Band -->
+        <ellipse cx="45" cy="62" rx="30" ry="10" stroke-width="2.5"/>
+        <line x1="15" y1="62" x2="15" y2="46" stroke-width="2.5"/>
+        <line x1="75" y1="62" x2="75" y2="46" stroke-width="2.5"/>
+        <path d="M15 46 Q15 36 45 36 Q75 36 75 46" stroke-width="2.5"/>
+        <!-- Diamond setting prongs -->
+        <path d="M38 36 L34 28 M52 36 L56 28 M45 34 L45 26" stroke-width="1.8"/>
+        <!-- Diamond -->
+        <path d="M45 16 L55 26 L45 34 L35 26 Z" stroke-width="2"/>
+        <path d="M35 26 L45 22 L55 26" stroke-width="1.5"/>
+        <line x1="45" y1="16" x2="45" y2="34" stroke-width="1" stroke-dasharray="2 2"/>
+      </svg>
+    </div>
+
+    <div class="doodle-scatter float-e" style="bottom:5%;left:2%;width:50px;height:50px;">
+      <svg viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="1.8"/>
+        <path d="M10 10 L15 19 M40 10 L35 19 M10 40 L15 31 M40 40 L35 31" stroke-width="1.2"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <p class="section-label on-cream fade-up">friday 4th june 2027</p>
+      <h2 class="section-script-heading day-heading fade-up delay-1">the wedding day</h2>
+      <p class="day-subhead fade-up delay-2">Monte do Serrinho Country House, Algarve</p>
+
+      <!-- GUESTS ARRIVE -->
+      <div class="timeline-phase fade-up delay-2">
+        <div class="phase-divider">
+          <div class="phase-rule"></div>
+          <span class="phase-name">Guests Arrive</span>
+          <div class="phase-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2 L13 9.5 L12 10.5 L11 9.5 Z M12 22 L11 14.5 L12 13.5 L13 14.5 Z M2 12 L9.5 11 L10.5 12 L9.5 13 Z M22 12 L14.5 13 L13.5 12 L14.5 11 Z" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="phase-rule"></div>
+        </div>
+        <table class="timeline-table">
+          <tr>
+            <td class="td-time">3:20 PM</td>
+            <td class="td-event">Arrival drinks &amp; freshen up</td>
+            <td class="td-location">The Gardens</td>
+          </tr>
+          <tr>
+            <td class="td-time">3:55 PM</td>
+            <td class="td-event">Please be seated</td>
+            <td class="td-location">The Gardens</td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- THE CEREMONY -->
+      <div class="timeline-phase fade-up delay-3">
+        <div class="phase-divider">
+          <div class="phase-rule"></div>
+          <span class="phase-name">The Ceremony</span>
+          <div class="phase-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2 L13 9.5 L12 10.5 L11 9.5 Z M12 22 L11 14.5 L12 13.5 L13 14.5 Z M2 12 L9.5 11 L10.5 12 L9.5 13 Z M22 12 L14.5 13 L13.5 12 L14.5 11 Z" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="phase-rule"></div>
+        </div>
+        <table class="timeline-table">
+          <tr>
+            <td class="td-time">4:00 PM</td>
+            <td class="td-event">Ceremony begins</td>
+            <td class="td-location">The Gardens</td>
+          </tr>
+          <tr>
+            <td class="td-time">4:55 PM</td>
+            <td class="td-event">Ceremony ends</td>
+            <td class="td-location">The Gardens</td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- COCKTAIL HOUR -->
+      <div class="timeline-phase fade-up delay-3">
+        <div class="phase-divider">
+          <div class="phase-rule"></div>
+          <span class="phase-name">Cocktail Hour</span>
+          <div class="phase-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2 L13 9.5 L12 10.5 L11 9.5 Z M12 22 L11 14.5 L12 13.5 L13 14.5 Z M2 12 L9.5 11 L10.5 12 L9.5 13 Z M22 12 L14.5 13 L13.5 12 L14.5 11 Z" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="phase-rule"></div>
+        </div>
+        <table class="timeline-table">
+          <tr>
+            <td class="td-time">5:00 PM</td>
+            <td class="td-event">Canapés — Round 1</td>
+            <td class="td-location">The Pool</td>
+          </tr>
+          <tr>
+            <td class="td-time">6:00 PM</td>
+            <td class="td-event">Canapés — Round 2</td>
+            <td class="td-location">The Pool</td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- DINNER & SPEECHES -->
+      <div class="timeline-phase fade-up delay-3">
+        <div class="phase-divider">
+          <div class="phase-rule"></div>
+          <span class="phase-name">Dinner &amp; Speeches</span>
+          <div class="phase-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2 L13 9.5 L12 10.5 L11 9.5 Z M12 22 L11 14.5 L12 13.5 L13 14.5 Z M2 12 L9.5 11 L10.5 12 L9.5 13 Z M22 12 L14.5 13 L13.5 12 L14.5 11 Z" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="phase-rule"></div>
+        </div>
+        <table class="timeline-table">
+          <tr>
+            <td class="td-time">6:30 PM</td>
+            <td class="td-event">Seated for dinner</td>
+            <td class="td-location">Under the Trees</td>
+          </tr>
+          <tr>
+            <td class="td-time">7:00 PM</td>
+            <td class="td-event">Speeches</td>
+            <td class="td-location">Under the Trees</td>
+          </tr>
+          <tr>
+            <td class="td-time">7:30 PM</td>
+            <td class="td-event">Dinner is served</td>
+            <td class="td-location">Under the Trees</td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- THE PARTY -->
+      <div class="timeline-phase fade-up delay-4">
+        <div class="phase-divider">
+          <div class="phase-rule"></div>
+          <span class="phase-name">The Party</span>
+          <div class="phase-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2 L13 9.5 L12 10.5 L11 9.5 Z M12 22 L11 14.5 L12 13.5 L13 14.5 Z M2 12 L9.5 11 L10.5 12 L9.5 13 Z M22 12 L14.5 13 L13.5 12 L14.5 11 Z" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="phase-rule"></div>
+        </div>
+        <table class="timeline-table">
+          <tr>
+            <td class="td-time">9:30 PM</td>
+            <td class="td-event">Band starts</td>
+            <td class="td-location">Indoor Dancefloor</td>
+          </tr>
+          <tr>
+            <td class="td-time">11:00 PM</td>
+            <td class="td-event">DJ takes over</td>
+            <td class="td-location">Indoor Dancefloor</td>
+          </tr>
+          <tr>
+            <td class="td-time">12:00 AM</td>
+            <td class="td-event">First shuttle bus</td>
+            <td class="td-location">Carpark</td>
+          </tr>
+          <tr>
+            <td class="td-time">1:00 AM</td>
+            <td class="td-event">Second shuttle bus</td>
+            <td class="td-location">Carpark</td>
+          </tr>
+          <tr>
+            <td class="td-time">2:00 AM</td>
+            <td class="td-event">Third shuttle bus</td>
+            <td class="td-location">Carpark</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       FOOD & DRINK
+  ================================================ -->
+  <section id="food" class="section section-coral">
+
+    <!-- Scattered doodles -->
+    <div class="doodle-scatter float-c" style="top:5%;left:3%;width:100px;height:110px;">
+      <!-- Bouquet small -->
+      <svg viewBox="0 0 80 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="40" cy="20" r="11" stroke-width="2"/>
+        <path d="M34,18 Q40,12 46,18 Q40,24 34,18 Z" stroke-width="1.5"/>
+        <circle cx="22" cy="32" r="9" stroke-width="2"/>
+        <path d="M17,30 Q22,24 27,30 Q22,36 17,30 Z" stroke-width="1.5"/>
+        <circle cx="58" cy="32" r="9" stroke-width="2"/>
+        <path d="M53,30 Q58,24 63,30 Q58,36 53,30 Z" stroke-width="1.5"/>
+        <path d="M30,42 Q24,46 18,53" stroke-width="1.8"/>
+        <path d="M50,42 Q56,46 62,53" stroke-width="1.8"/>
+        <path d="M40,31 Q39,48 39,65" stroke-width="2"/>
+        <path d="M22,42 Q29,52 39,60" stroke-width="2"/>
+        <path d="M58,42 Q51,52 41,60" stroke-width="2"/>
+        <path d="M28,65 Q40,61 52,65 Q49,71 40,73 Q31,71 28,65 Z" stroke-width="2"/>
+      </svg>
+    </div>
+
+    <div class="doodle-scatter float-a" style="bottom:8%;right:4%;width:90px;height:90px;">
+      <!-- Wine glass -->
+      <svg viewBox="0 0 80 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <!-- Bowl -->
+        <path d="M20 12 L16 42 Q16 62 40 62 Q64 62 64 42 L60 12 Z" stroke-width="2.5"/>
+        <!-- Liquid line -->
+        <path d="M22 36 Q40 32 58 36" stroke-width="1.5"/>
+        <!-- Stem -->
+        <line x1="40" y1="62" x2="40" y2="85" stroke-width="2.5"/>
+        <!-- Base -->
+        <path d="M22 85 Q40 81 58 85" stroke-width="2.5"/>
+        <!-- Bubbles -->
+        <circle cx="32" cy="46" r="2" stroke-width="1.5"/>
+        <circle cx="42" cy="42" r="1.5" stroke-width="1.5"/>
+        <circle cx="50" cy="48" r="2" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <div class="doodle-scatter float-d" style="top:40%;right:2%;width:42px;height:42px;">
+      <svg viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="1.8"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <!-- Cake illustration -->
+      <div class="food-icon-wrap fade-up">
+        <svg viewBox="0 0 90 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <!-- Candles -->
+          <line x1="30" y1="14" x2="30" y2="26" stroke-width="2.5"/>
+          <line x1="45" y1="10" x2="45" y2="24" stroke-width="2.5"/>
+          <line x1="60" y1="14" x2="60" y2="26" stroke-width="2.5"/>
+          <!-- Flames -->
+          <path d="M30 14 Q27 10 30 6 Q33 10 30 14 Z" stroke-width="1.8"/>
+          <path d="M45 10 Q42 6 45 2 Q48 6 45 10 Z" stroke-width="1.8"/>
+          <path d="M60 14 Q57 10 60 6 Q63 10 60 14 Z" stroke-width="1.8"/>
+          <!-- Top tier -->
+          <rect x="25" y="26" width="40" height="20" rx="4" stroke-width="2.5"/>
+          <path d="M28 34 Q45 30 62 34" stroke-width="1.5"/>
+          <!-- Middle tier -->
+          <rect x="15" y="46" width="60" height="22" rx="4" stroke-width="2.5"/>
+          <path d="M18 56 Q45 52 72 56" stroke-width="1.5"/>
+          <path d="M18 62 Q45 66 72 62" stroke-width="1.5"/>
+          <!-- Bottom tier -->
+          <rect x="5" y="68" width="80" height="26" rx="4" stroke-width="2.5"/>
+          <path d="M8 80 Q45 76 82 80" stroke-width="1.5"/>
+          <path d="M8 87 Q45 91 82 87" stroke-width="1.5"/>
+        </svg>
+      </div>
+
+      <h2 class="section-script-heading food-heading fade-up delay-1">food &amp; drink</h2>
+      <div class="food-body fade-up delay-2">
+        <p>Everything on the day — food and drinks — is included.</p>
+        <p>We've worked with the team at Monte do Serrinho to put together a beautifully curated four-course Portuguese menu, celebrating the very best of Algarve cuisine. Think fresh seafood, sun-ripened produce, and flavours that taste even better in the sunshine.</p>
+        <p>It's going to be a feast. We hope you're hungry. 🍊</p>
+      </div>
+      <div class="food-note fade-up delay-3">
+        Any dietary requirements? Please let us know when you RSVP and we'll make sure you're well looked after.
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       TRAVEL & WHERE TO STAY
+  ================================================ -->
+  <section id="travel" class="section section-cream">
+
+    <div class="doodle-scatter float-b" style="top:5%;right:3%;width:50px;height:50px;">
+      <svg viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="1.8"/>
+        <path d="M10 10 L15 19 M40 10 L35 19 M10 40 L15 31 M40 40 L35 31" stroke-width="1.2"/>
+      </svg>
+    </div>
+    <div class="doodle-scatter float-e" style="bottom:6%;left:2%;width:44px;height:44px;">
+      <svg viewBox="0 0 60 56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M30 48 Q16 36 10 28 Q4 18 10 11 Q16 4 24 8 Q28 10 30 14 Q32 10 36 8 Q44 4 50 11 Q56 18 50 28 Q44 36 30 48 Z" stroke-width="2.5"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <h2 class="section-script-heading travel-heading fade-up">travel &amp; where to stay</h2>
+      <p class="travel-subhead fade-up delay-1">everything you need to get here</p>
+
+      <div class="travel-grid">
+        <!-- Getting There -->
+        <div class="travel-card fade-up delay-2">
+          <div class="travel-icon">
+            <!-- Plane -->
+            <svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M50 18 Q58 14 56 22 L36 34 L38 50 L32 54 L28 40 L18 46 L18 52 L13 54 L12 44 L8 40 L10 35 L16 35 L32 25 L12 16 L14 10 L28 16 Z" stroke-width="2"/>
+            </svg>
+          </div>
+          <p class="travel-card-title">Getting There ✈️</p>
+          <p class="travel-card-body">Fly into Faro Airport — Ryanair operates daily direct flights. Faro is approximately 1 hour's drive from Cabanas de Tavira.</p>
+        </div>
+
+        <!-- Where to Stay -->
+        <div class="travel-card fade-up delay-3">
+          <div class="travel-icon">
+            <!-- Location pin / sun hybrid -->
+            <svg viewBox="0 0 60 70" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M30 6 Q44 6 50 18 Q56 30 44 42 Q37 50 30 62 Q23 50 16 42 Q4 30 10 18 Q16 6 30 6 Z" stroke-width="2.5"/>
+              <circle cx="30" cy="28" r="8" stroke-width="2"/>
+              <path d="M30 14 L30 10 M30 46 L30 42 M18 28 L14 28 M46 28 L42 28" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <p class="travel-card-title">Where to Stay 🏡</p>
+          <p class="travel-card-body">We kindly ask that all guests stay in the beautiful town of Cabanas de Tavira. Sinéad's family have been holidaying here for over 20 years — it's a truly special place and we can't wait to share it with you all.</p>
+          <p class="travel-card-body" style="margin-top:0.75rem;">Browse accommodation in Cabanas below:</p>
+          <div class="booking-row" style="margin-top:1rem;">
+            <a
+              href="https://www.booking.com/searchresults.html?ss=Cabanas+de+Tavira%2C+Portugal&checkin=2027-06-03&checkout=2027-06-07&group_adults=2"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-booking"
+            >
+              🏠 Find accommodation in Cabanas de Tavira →
+            </a>
+          </div>
+        </div>
+
+        <!-- Getting to the Venue -->
+        <div class="travel-card fade-up delay-4">
+          <div class="travel-icon">
+            <!-- Bus -->
+            <svg viewBox="0 0 70 60" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <!-- Body -->
+              <rect x="6" y="8" width="58" height="34" rx="8" stroke-width="2.5"/>
+              <!-- Windows -->
+              <rect x="12" y="14" width="12" height="10" rx="3" stroke-width="1.8"/>
+              <rect x="29" y="14" width="12" height="10" rx="3" stroke-width="1.8"/>
+              <rect x="46" y="14" width="12" height="10" rx="3" stroke-width="1.8"/>
+              <!-- Undercarriage -->
+              <path d="M10 42 L10 48 M60 42 L60 48" stroke-width="2"/>
+              <!-- Wheels -->
+              <circle cx="18" cy="50" r="7" stroke-width="2.5"/>
+              <circle cx="52" cy="50" r="7" stroke-width="2.5"/>
+              <circle cx="18" cy="50" r="2" stroke-width="1.5"/>
+              <circle cx="52" cy="50" r="2" stroke-width="1.5"/>
+              <!-- Front details -->
+              <line x1="6" y1="28" x2="64" y2="28" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <p class="travel-card-title">Getting to the Venue 🚌</p>
+          <p class="travel-card-body">Shuttle buses will be organised from Cabanas de Tavira to Monte do Serrinho on the wedding day — so sit back, relax, and leave the driving to us.</p>
+          <p class="travel-card-body" style="margin-top:0.75rem;">Pick-up points and times will be confirmed closer to the date. There is also parking available on site for anyone who prefers to drive.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       RSVP
+  ================================================ -->
+  <section id="rsvp" class="section section-coral">
+
+    <!-- Scattered hearts -->
+    <div class="doodle-scatter float-a" style="top:10%;left:5%;width:60px;height:56px;">
+      <svg viewBox="0 0 60 56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M30 48 Q16 36 10 28 Q4 18 10 11 Q16 4 24 8 Q28 10 30 14 Q32 10 36 8 Q44 4 50 11 Q56 18 50 28 Q44 36 30 48 Z" stroke-width="2.5"/>
+      </svg>
+    </div>
+    <div class="doodle-scatter float-c" style="top:12%;right:6%;width:44px;height:40px;">
+      <svg viewBox="0 0 60 56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M30 48 Q16 36 10 28 Q4 18 10 11 Q16 4 24 8 Q28 10 30 14 Q32 10 36 8 Q44 4 50 11 Q56 18 50 28 Q44 36 30 48 Z" stroke-width="2.5"/>
+      </svg>
+    </div>
+    <div class="doodle-scatter float-e" style="bottom:10%;left:8%;width:36px;height:34px;">
+      <svg viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="1.8"/>
+      </svg>
+    </div>
+    <div class="doodle-scatter float-d" style="bottom:12%;right:7%;width:42px;height:40px;">
+      <svg viewBox="0 0 60 56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M30 48 Q16 36 10 28 Q4 18 10 11 Q16 4 24 8 Q28 10 30 14 Q32 10 36 8 Q44 4 50 11 Q56 18 50 28 Q44 36 30 48 Z" stroke-width="2.5"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <!-- Envelope illustration -->
+      <div class="rsvp-icon-wrap fade-up">
+        <svg viewBox="0 0 110 80" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <!-- Envelope body -->
+          <rect x="4" y="10" width="102" height="64" rx="6" stroke-width="2.5"/>
+          <!-- V flap open -->
+          <path d="M4 10 L55 48 L106 10" stroke-width="2.5"/>
+          <!-- Side diagonals (back of envelope) -->
+          <path d="M4 74 L40 46" stroke-width="1.5"/>
+          <path d="M106 74 L70 46" stroke-width="1.5"/>
+          <!-- Bow on flap -->
+          <path d="M55 30 Q47 24 40 26 Q42 31 55 30 Z" stroke-width="2"/>
+          <path d="M55 30 Q63 24 70 26 Q68 31 55 30 Z" stroke-width="2"/>
+          <circle cx="55" cy="30" r="3" stroke-width="2"/>
+          <!-- Ribbon tails -->
+          <path d="M52 33 Q48 40 44 46" stroke-width="1.8"/>
+          <path d="M58 33 Q62 40 66 46" stroke-width="1.8"/>
+        </svg>
+      </div>
+
+      <h2 class="section-script-heading rsvp-heading fade-up delay-1">RSVP</h2>
+      <p class="rsvp-body fade-up delay-2">We'd love to know you're coming! 🎉</p>
+      <p class="rsvp-deadline fade-up delay-2">Please RSVP by 1st February 2027</p>
+
+      <div class="fade-up delay-3">
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-rsvp"
+          aria-label="RSVP to Sinéad and AJ's wedding"
+        >
+          RSVP Here →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       FAQ
+  ================================================ -->
+  <section id="faq" class="section section-cream">
+
+    <div class="doodle-scatter float-c" style="top:4%;right:3%;width:80px;height:80px;">
+      <!-- Ring doodle -->
+      <svg viewBox="0 0 90 90" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <ellipse cx="45" cy="62" rx="30" ry="10" stroke-width="2.5"/>
+        <line x1="15" y1="62" x2="15" y2="46" stroke-width="2.5"/>
+        <line x1="75" y1="62" x2="75" y2="46" stroke-width="2.5"/>
+        <path d="M15 46 Q15 36 45 36 Q75 36 75 46" stroke-width="2.5"/>
+        <path d="M38 36 L34 28 M52 36 L56 28 M45 34 L45 26" stroke-width="1.8"/>
+        <path d="M45 16 L55 26 L45 34 L35 26 Z" stroke-width="2"/>
+        <path d="M35 26 L45 22 L55 26" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <h2 class="section-script-heading faq-heading fade-up">got questions?</h2>
+      <p class="faq-subhead fade-up delay-1">we've got answers</p>
+
+      <div class="fade-up delay-2">
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-q-left">
+              <svg class="faq-spark" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="2"/>
+              </svg>
+              When do I need to RSVP by?
+            </span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" stroke-width="2"/>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            <p>Please RSVP by <strong>1st February 2027</strong>. This gives us plenty of time to finalise numbers with our venue and caterers.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-q-left">
+              <svg class="faq-spark" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="2"/>
+              </svg>
+              What's the dress code?
+            </span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" stroke-width="2"/>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            <p>Dress for a warm summer's evening in the Algarve — think cocktail attire with a relaxed, summery feel. Florals, linens, and light layers all work beautifully.</p>
+            <p>The weather in June averages a high of 25°C (77°F) during the day, cooling to around 16°C (61°F) in the evening — warm, sunny, and almost entirely rain-free. It will be an outdoor ceremony, so bear that in mind for footwear!</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-q-left">
+              <svg class="faq-spark" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="2"/>
+              </svg>
+              Is there parking at the venue?
+            </span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" stroke-width="2"/>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            <p>Yes — there is parking available on site at Monte do Serrinho for anyone who wishes to drive. However, please be mindful that there will be an open bar on the night, and shuttle buses will be running back to Cabanas at midnight, 1 AM, and 2 AM for those who'd rather not drive home.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-q-left">
+              <svg class="faq-spark" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="2"/>
+              </svg>
+              What time should I arrive?
+            </span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" stroke-width="2"/>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            <p>Guests are welcome from <strong>3:20 PM</strong>. The ceremony begins promptly at <strong>4:00 PM</strong> — please be seated by 3:55 PM.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-q-left">
+              <svg class="faq-spark" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="2"/>
+              </svg>
+              I have dietary requirements — who do I tell?
+            </span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" stroke-width="2"/>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            <p>Please include your dietary requirements when you RSVP and we'll ensure you're looked after. Any questions, feel free to reach out to us directly.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-q-left">
+              <svg class="faq-spark" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="2"/>
+              </svg>
+              When will shuttle bus times be confirmed?
+            </span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" stroke-width="2"/>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            <p>Pick-up points and times from Cabanas de Tavira will be shared with all guests closer to the date. Watch this space — or drop us a message if you have questions.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-q-left">
+              <svg class="faq-spark" viewBox="0 0 50 50" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M25 4 L26.5 22 L25 23.5 L23.5 22 Z M25 46 L23.5 28 L25 26.5 L26.5 28 Z M4 25 L22 23.5 L23.5 25 L22 26.5 Z M46 25 L28 26.5 L26.5 25 L28 23.5 Z" stroke-width="2"/>
+              </svg>
+              I still have questions — how do I get in touch?
+            </span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" stroke-width="2"/>
+            </svg>
+          </summary>
+          <div class="faq-answer">
+            <p>You can reach us at:</p>
+            <p>
+              Sinéad → <a href="mailto:sineadchession@gmail.com">sineadchession@gmail.com</a><br>
+              AJ → <a href="mailto:aj.sherlock93@gmail.com">aj.sherlock93@gmail.com</a>
+            </p>
+            <p>We'll get back to you as soon as we can! 💛</p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       FOOTER
+  ================================================ -->
+  <footer>
+    <p class="footer-names">Sinéad &amp; AJ</p>
+    <p class="footer-date">04 · 06 · 2027 &nbsp;·&nbsp; Monte do Serrinho, Algarve</p>
+  </footer>
+
+  <!-- ================================================
+       JAVASCRIPT
+  ================================================ -->
+  <script>
+    /* ---- Countdown Timer ---- */
+    (function () {
+      // Portugal summer time = UTC+1 (WEST)
+      const target = new Date('2027-06-04T16:00:00+01:00').getTime();
+
+      const els = {
+        days:  document.getElementById('cd-days'),
+        hours: document.getElementById('cd-hours'),
+        mins:  document.getElementById('cd-mins'),
+        secs:  document.getElementById('cd-secs'),
+      };
+
+      function pad(n) {
+        return String(Math.max(0, n)).padStart(2, '0');
+      }
+
+      function tick(el, val) {
+        const newVal = pad(val);
+        if (el.textContent !== newVal) {
+          el.classList.remove('tick');
+          void el.offsetWidth; // reflow
+          el.classList.add('tick');
+          el.textContent = newVal;
+          setTimeout(() => el.classList.remove('tick'), 180);
+        }
+      }
+
+      function update() {
+        const now  = Date.now();
+        const diff = Math.max(0, target - now);
+
+        const totalSecs = Math.floor(diff / 1000);
+        const days  = Math.floor(totalSecs / 86400);
+        const hours = Math.floor((totalSecs % 86400) / 3600);
+        const mins  = Math.floor((totalSecs % 3600) / 60);
+        const secs  = totalSecs % 60;
+
+        // Days: show full number (no leading zero needed)
+        const dStr = String(days);
+        if (els.days.textContent !== dStr) {
+          els.days.classList.remove('tick');
+          void els.days.offsetWidth;
+          els.days.classList.add('tick');
+          els.days.textContent = dStr;
+          setTimeout(() => els.days.classList.remove('tick'), 180);
+        }
+
+        tick(els.hours, hours);
+        tick(els.mins, mins);
+        tick(els.secs, secs);
+      }
+
+      update();
+      setInterval(update, 1000);
+    })();
+
+    /* ---- Mobile nav hamburger ---- */
+    (function () {
+      const btn     = document.querySelector('.nav-hamburger');
+      const overlay = document.querySelector('.nav-overlay');
+      const links   = overlay.querySelectorAll('a');
+
+      function close() {
+        btn.classList.remove('open');
+        overlay.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      }
+
+      btn.addEventListener('click', () => {
+        const isOpen = overlay.classList.contains('open');
+        if (isOpen) {
+          close();
+        } else {
+          btn.classList.add('open');
+          overlay.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+          document.body.style.overflow = 'hidden';
+        }
+      });
+
+      links.forEach(link => link.addEventListener('click', close));
+    })();
+
+    /* ---- Scroll fade-up animations ---- */
+    (function () {
+      const els = document.querySelectorAll('.fade-up');
+
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(el => el.classList.add('visible'));
+        return;
+      }
+
+      const observer = new IntersectionObserver(
+        entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      );
+
+      els.forEach(el => observer.observe(el));
+    })();
+
+    /* ---- Smooth scroll for nav links (fallback for older browsers) ---- */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const id  = this.getAttribute('href');
+        if (id === '#') return;
+        const target = document.querySelector(id);
+        if (target) {
+          e.preventDefault();
+          const navH = document.querySelector('.nav').offsetHeight;
+          const top  = target.getBoundingClientRect().top + window.scrollY - navH;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
